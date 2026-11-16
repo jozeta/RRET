@@ -8,15 +8,30 @@
 **RRET (Rifle Range Estimation Trainer)** is a modern, high-precision First Focal Plane (FFP) scope simulator and distance estimation interactive web application. Designed for precision shooters, field competitors, snipers, and long-range enthusiasts, RRET provides real-world field scenarios to train distance estimation using MIL/MRAD reticle subtensions.
 
 **🔗 Try it live: [jozeta.github.io/RRET](https://jozeta.github.io/RRET/)** — no install or setup required, runs entirely in your browser.
-**Version 2.2.0** (shown in the app's footer and About page).
+**Version 2.2.1** (shown in the app's footer and About page).
 
-### What's new in 2.2.0
+### What's new in 2.2.1
 
-- The Låda Glass 2.0.0 look: glass panels with a real edge and a soft top light, rounder corners,
-  a lit primary button, and history and progress tables in rounded frames.
+- Updated to Låda Glass 2.2.0 (CSS fixes only; no change to how the app works).
+- README now has a screenshot gallery.
 - Installed (offline) copies update to the new files on the next online visit.
 
 Older versions: see [CHANGELOG.md](CHANGELOG.md).
+
+### Screenshots
+
+<table>
+<tr>
+<td align="center"><img src="docs/screenshots/home.png" alt="Home: the hero reticle demo and your progress" width="300"><br>Home: the hero reticle demo and your progress</td>
+<td align="center"><img src="docs/screenshots/simulator.png" alt="Simulator: measure the target in MILs and enter the range" width="300"><br>Simulator: measure the target in MILs and enter the range</td>
+<td align="center"><img src="docs/screenshots/learn.png" alt="Learn: how MIL ranging works" width="300"><br>Learn: how MIL ranging works</td>
+</tr>
+<tr>
+<td align="center"><img src="docs/screenshots/targets.png" alt="Target library: 86 real-size targets" width="300"><br>Target library: 86 real-size targets</td>
+<td align="center"><img src="docs/screenshots/settings.png" alt="Settings: scope profile, reticle and screen calibration" width="300"><br>Settings: scope profile, reticle and screen calibration</td>
+<td align="center"><img src="docs/screenshots/simulator-phone.png" alt="Simulator on a phone (390 px wide)" width="300"><br>Simulator on a phone (390 px wide)</td>
+</tr>
+</table>
 
 ---
 

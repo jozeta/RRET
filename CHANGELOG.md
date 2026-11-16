@@ -7,6 +7,13 @@ these disagree.
 
 ## Unreleased
 
+## 2.2.1 — 2026-11-12
+
+- Låda Glass updated from 2.0.0 to 2.2.0 (vendored in `vendor/lada-glass/2.2.0/`, replacing
+  2.0.0): CSS fixes plus notification styles that the app doesn't use; no feature changes
+- The offline cache is renamed (`rret-2.2.1`) and precaches the new files
+- README: screenshot gallery (`docs/screenshots/`)
+
 ## 2.2.0 — 2026-11-11
 
 - Låda Glass 2.0.0 (vendored in `vendor/lada-glass/2.0.0/`, replacing 1.1.1): glass panels get a
