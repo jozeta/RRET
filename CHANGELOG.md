@@ -7,6 +7,12 @@ these disagree.
 
 ## Unreleased
 
+## 2.2.2 — 2026-11-16
+
+- Låda Glass 2.2.0 → 2.2.1: bug fixes only; the app's behaviour doesn't change. (vendored in
+  `vendor/lada-glass/2.2.1/`, replacing 2.2.0)
+- The offline cache is renamed (`rret-2.2.2`) and precaches the new files
+
 ## 2.2.1 — 2026-11-12
 
 - Låda Glass updated from 2.0.0 to 2.2.0 (vendored in `vendor/lada-glass/2.2.0/`, replacing

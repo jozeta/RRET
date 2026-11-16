@@ -8,9 +8,14 @@
 **RRET (Rifle Range Estimation Trainer)** is a modern, high-precision First Focal Plane (FFP) scope simulator and distance estimation interactive web application. Designed for precision shooters, field competitors, snipers, and long-range enthusiasts, RRET provides real-world field scenarios to train distance estimation using MIL/MRAD reticle subtensions.
 
 **🔗 Try it live: [jozeta.github.io/RRET](https://jozeta.github.io/RRET/)** — no install or setup required, runs entirely in your browser.
-**Version 2.2.1** (shown in the app's footer and About page).
+**Version 2.2.2** (shown in the app's footer and About page).
 
-### What's new in 2.2.1
+### What's new in 2.2.2
+
+- Updated to Låda Glass 2.2.1 (bug fixes only; no change to how the app works).
+- Installed (offline) copies update to the new files on the next online visit.
+
+### 2.2.1
 
 - Updated to Låda Glass 2.2.0 (CSS fixes only; no change to how the app works).
 - README now has a screenshot gallery.
